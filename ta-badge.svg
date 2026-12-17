@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <rect width="80" height="80" rx="16" fill="#0a0a0a"/>
-  <rect width="80" height="80" rx="16" fill="none" stroke="#333" stroke-width="1"/>
-  <text x="40" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#f5f5f5" letter-spacing="-1">TA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="TA — Trevin Alonzo">
+  <title>TA — Trevin Alonzo</title>
+  <rect width="80" height="80" rx="0" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="79" height="79" rx="0" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="40" y="54" text-anchor="middle" font-family="'Barlow Condensed', 'Arial Narrow', 'Helvetica Neue', sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#ffffff">TA</text>
+  <rect x="66" y="66" width="6" height="6" fill="#6799fe"/>
 </svg>
