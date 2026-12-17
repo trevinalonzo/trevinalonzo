@@ -91,9 +91,7 @@ const BADGE = `
 
 const JOBS = [
   ["header.png", HEADER, 1280, 2],
-  ["sect-01.png", sectionHead("01", "Selected work", "Seven builds"), 1280, 2],
-  ["sect-02.png", sectionHead("02", "Workbench", "Small tools"), 1280, 2],
-  ["sect-03.png", sectionHead("03", "Colophon", "Note"), 1280, 2],
+  ["repos.png", sectionHead("01", "Repositories", "Public"), 1280, 2],
   ["ta-badge.png", BADGE, 80, 2],
 ];
 
