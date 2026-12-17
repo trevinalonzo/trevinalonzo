@@ -58,7 +58,7 @@ html, body { background: var(--ink); }
 `;
 
 const HEADER = `
-<div class="stage" style="padding: 44px 48px 40px">
+<div class="stage" style="padding: 44px 48px 56px">
   <div class="ticker">
     <span>Software · Automations · Interactives</span>
     <span>Software Engineer · Chicago</span>
@@ -66,10 +66,6 @@ const HEADER = `
   </div>
   <div style="display:flex;align-items:flex-end;gap:0.08em;margin-top:30px;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:176px;line-height:0.8;letter-spacing:-0.01em;white-space:nowrap">
     <span>Trevin Alonzo</span><span style="display:block;width:0.055em;height:0.68em;background:var(--accent)"></span>
-  </div>
-  <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--hair);margin-top:32px;padding-top:16px">
-    <p style="font-family:var(--body);font-size:15px;color:var(--bone-2)">I build software, automations, and interactives.</p>
-    <p style="font-family:var(--mono);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--bone-dim)">trevinalonzo.com ↗</p>
   </div>
 </div>`;
 
